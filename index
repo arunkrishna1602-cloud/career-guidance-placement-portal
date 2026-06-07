@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance Portal - 1st Year Students</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>🎯 CareerPath</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="showPage('home')">Home</a></li>
+                <li><a href="#tests" onclick="showPage('tests')">Assessments</a></li>
+                <li><a href="#results" onclick="showPage('results')">My Results</a></li>
+                <li><a href="#about" onclick="showPage('about')">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Welcome to CareerPath</h1>
+                    <p>Discover Your Perfect Career Match</p>
+                    <p class="subtitle">As a 1st year student, it's the perfect time to explore your career options and understand your strengths.</p>
+                    <button class="btn btn-primary btn-lg" onclick="showPage('tests')">Start Assessment</button>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-card">
+                        <h3>📊 Skill Assessment</h3>
+                        <p>Evaluate your technical and soft skills</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>💼 Career Guidance</h3>
+                        <p>Get personalized career recommendations</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>📈 Progress Tracking</h3>
+                        <p>Monitor your improvement over time</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Assessment Tests Page -->
+        <section id="tests" class="page">
+            <h1>Career Assessment Tests</h1>
+            <p class="section-subtitle">Choose a test to evaluate your skills and interests</p>
+            
+            <div class="tests-grid">
+                <!-- Aptitude Test -->
+                <div class="test-card">
+                    <h3>🧠 Aptitude Test</h3>
+                    <p>Assess your logical reasoning, numerical, and verbal abilities</p>
+                    <button class="btn btn-primary" onclick="startTest('aptitude')">Start Test</button>
+                </div>
+
+                <!-- Technical Skills Test -->
+                <div class="test-card">
+                    <h3>💻 Technical Skills</h3>
+                    <p>Evaluate your programming and tech knowledge</p>
+                    <button class="btn btn-primary" onclick="startTest('technical')">Start Test</button>
+                </div>
+
+                <!-- Soft Skills Test -->
+                <div class="test-card">
+                    <h3>🤝 Soft Skills</h3>
+                    <p>Measure communication, teamwork, and leadership abilities</p>
+                    <button class="btn btn-primary" onclick="startTest('soft')">Start Test</button>
+                </div>
+
+                <!-- Career Interest Test -->
+                <div class="test-card">
+                    <h3>🎯 Career Interest</h3>
+                    <p>Discover your ideal career domains and roles</p>
+                    <button class="btn btn-primary" onclick="startTest('interest')">Start Test</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz Section (Hidden by default) -->
+        <section id="quiz-section" class="page hidden">
+            <div class="quiz-container">
+                <div class="quiz-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p id="questionCounter">Question 1 of 10</p>
+                </div>
+
+                <div class="quiz-content">
+                    <h3 id="questionTitle"></h3>
+                    <div id="optionsContainer" class="options-container"></div>
+                </div>
+
+                <div class="quiz-buttons">
+                    <button class="btn btn-secondary" onclick="previousQuestion()">Previous</button>
+                    <button class="btn btn-primary" onclick="nextQuestion()" id="nextBtn">Next</button>
+                    <button class="btn btn-success hidden" onclick="submitTest()" id="submitBtn">Submit Test</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Page -->
+        <section id="results" class="page">
+            <h1>My Assessment Results</h1>
+            <div id="resultsContainer" class="results-container">
+                <div class="empty-state">
+                    <p>No tests completed yet. Start an assessment to see your results here.</p>
+                    <button class="btn btn-primary" onclick="showPage('tests')">Take Your First Test</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <h1>About CareerPath</h1>
+            <div class="about-content">
+                <h2>Our Mission</h2>
+                <p>CareerPath is dedicated to helping 1st year students discover their strengths, explore career options, and make informed decisions about their future.</p>
+                
+                <h2>How It Works</h2>
+                <ol>
+                    <li><strong>Take Assessments:</strong> Complete career and skill assessment tests</li>
+                    <li><strong>Get Results:</strong> Receive detailed analysis of your strengths</li>
+                    <li><strong>Explore Careers:</strong> Discover suitable career paths based on your profile</li>
+                    <li><strong>Plan Future:</strong> Create an action plan for your career development</li>
+                </ol>
+
+                <h2>Assessment Types</h2>
+                <ul>
+                    <li><strong>Aptitude Test:</strong> Evaluates logical, numerical, and verbal reasoning</li>
+                    <li><strong>Technical Skills:</strong> Assesses programming and technology knowledge</li>
+                    <li><strong>Soft Skills:</strong> Measures communication and interpersonal abilities</li>
+                    <li><strong>Career Interest:</strong> Identifies your preferred career domains</li>
+                </ul>
+
+                <h2>Contact & Support</h2>
+                <p>Email: support@careerpath.com | Phone: +91-XXXXXX | WhatsApp: +91-XXXXXX</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 CareerPath. All rights reserved. | Helping 1st Year Students Plan Their Future</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
